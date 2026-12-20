@@ -34,3 +34,7 @@
 我主要是已经有一套用习惯、改了很多的终端NoxBuild，不想为了手机App把原生终端换掉，所以才选了这条Leader+ACP迁移路线。
 
 所以如果你也在用tmux抓屏，或者在纠结后端方案，可以拿去跟自己的小机研究一下～
+
+## License
+
+[MITNC-1.0](LICENSE) © 2026 Pyruslili
